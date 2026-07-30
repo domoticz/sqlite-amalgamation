@@ -194,6 +194,7 @@ target_sources(
 target_include_directories(
     sqlite.library
     INTERFACE
+        "$<BUILD_INTERFACE:${CMAKE_CURRENT_BINARY_DIR}>"
         "$<BUILD_INTERFACE:${CMAKE_CURRENT_SOURCE_DIR}/source>"
         "$<INSTALL_INTERFACE:include>"
 )
